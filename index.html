@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teskari Matn Generator</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f0f0f0;
+        }
+        input, button {
+            padding: 10px;
+            font-size: 16px;
+            margin: 5px;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            font-size: 20px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+    <h1>Teskari Matn Generator</h1>
+    <input type="text" id="inputText" placeholder="Matn kiriting">
+    <button onclick="reverseText()">Teskari</button>
+
+    <div id="result"></div>
+
+    <script>
+        function reverseText() {
+            const text = document.getElementById('inputText').value;
+            const reversed = text.split('').reverse().join('');
+            document.getElementById('result').innerText = reversed;
+        }
+    </script>
+</body>
+</html>
